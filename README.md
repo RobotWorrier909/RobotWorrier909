@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/minecraft-world.svg?v=1" width="100%" alt="Minecraft-inspired PREM Systems and Beyond landscape banner"/>
+<img src="./assets/overworld-landscape.svg?v=2" width="100%" alt="Minecraft-inspired PREM Systems and Beyond landscape banner"/>
 
-### PREM / SYSTEMS & BEYOND — THE OVERWORLD
+### PREM / SYSTEMS & BEYOND
 
-*Exploring systems, one block at a time.*
+*A little curiosity. A whole world to explore.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-RobotWorrier909-111827?style=flat-square&logo=github)](https://github.com/RobotWorrier909)
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
