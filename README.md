@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Cyan and violet flowing network wave banner"/>
+<img src="./assets/profile-banner.svg" width="100%" alt="Animated PREM Systems and Beyond cyan-violet network banner"/>
 
-### Engineering curiosity into working systems.
+### PREM / SYSTEMS & BEYOND
 
-*Understanding the world through code, mathematics, physics and experimentation.*
+*Engineering curiosity into working systems.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-RobotWorrier909-111827?style=flat-square&logo=github)](https://github.com/RobotWorrier909)
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
