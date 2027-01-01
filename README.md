@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg?v=2" width="100%" alt="PREM Systems and Beyond banner with vector-rendered title and topic labels"/>
+<img src="./assets/minecraft-world.svg" width="100%" alt="Minecraft-inspired PREM Systems and Beyond landscape banner"/>
 
-### PREM / SYSTEMS & BEYOND
+### PREM / SYSTEMS & BEYOND — OVERWORLD
 
 *Engineering curiosity into working systems.*
 
