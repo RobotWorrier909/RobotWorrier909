@@ -102,13 +102,6 @@ Linux · System internals · Documentation
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=RobotWorrier909&bg_color=0D1117&color=8BD450&line=C58A45&point=E6B85C&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
-### ⛏️ CONTRIBUTION BIOME
-
-<picture>
-  <img src="https://ghchart.rshah.org/8BD450/RobotWorrier909" alt="Live GitHub contribution calendar in Minecraft grass-green tones" width="100%"/>
-</picture>
-
-<sub>Each block represents your actual GitHub contribution activity. Darker to brighter green follows the contribution intensity.</sub>
 
 </div>
 
