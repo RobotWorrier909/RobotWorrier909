@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/overworld-landscape.svg?v=2" width="100%" alt="Minecraft-inspired PREM Systems and Beyond landscape banner"/>
+<img src="./assets/prem-minecraft-overworld.jpg" width="100%" alt="Minecraft-inspired PREM Systems and Beyond landscape banner"/>
 
 ### PREM / SYSTEMS & BEYOND
 
