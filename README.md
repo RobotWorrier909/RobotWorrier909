@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Animated PREM Systems and Beyond cyan-violet network banner"/>
+<img src="./assets/profile-banner.svg?v=2" width="100%" alt="PREM Systems and Beyond banner with vector-rendered title and topic labels"/>
 
 ### PREM / SYSTEMS & BEYOND
 
