@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/minecraft-world.svg" width="100%" alt="Minecraft-inspired PREM Systems and Beyond landscape banner"/>
+<img src="./assets/minecraft-world.svg?v=1" width="100%" alt="Minecraft-inspired PREM Systems and Beyond landscape banner"/>
 
-### PREM / SYSTEMS & BEYOND — OVERWORLD
+### PREM / SYSTEMS & BEYOND — THE OVERWORLD
 
-*Engineering curiosity into working systems.*
+*Exploring systems, one block at a time.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-RobotWorrier909-111827?style=flat-square&logo=github)](https://github.com/RobotWorrier909)
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
@@ -97,10 +97,10 @@ Linux · System internals · Documentation
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=RobotWorrier909&show_icons=true&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" height="165" alt="GitHub profile statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RobotWorrier909&layout=compact&hide_border=true&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9" height="165" alt="Most used languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=RobotWorrier909&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8BD450&icon_color=E6B85C&text_color=E8E3D2&rank_icon=github" height="165" alt="GitHub profile statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RobotWorrier909&layout=compact&hide_border=true&bg_color=0D1117&title_color=8BD450&text_color=E8E3D2" height="165" alt="Most used languages"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RobotWorrier909&bg_color=0D1117&color=67E8F9&line=8B5CF6&point=E0F2FE&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RobotWorrier909&bg_color=0D1117&color=8BD450&line=C58A45&point=E6B85C&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
 </div>
 
