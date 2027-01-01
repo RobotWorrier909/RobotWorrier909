@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B18,45:123B55,100:6246A5&text=PREM&fontColor=EAFBFF&fontSize=64&fontAlignY=38&desc=SYSTEMS%20%E2%80%A2%20INTELLIGENCE%20%E2%80%A2%20SCIENTIFIC%20COMPUTING&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Prem — Systems, Intelligence, Scientific Computing"/>
+<img src="./assets/profile-banner.svg" width="100%" alt="Cyan and violet flowing network wave banner"/>
 
 ### Engineering curiosity into working systems.
 
