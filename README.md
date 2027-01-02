@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/cosmic-voyage-banner.svg" width="100%" alt="Minecraft-inspired pirate ship sailing across a cosmic ocean beneath a galaxy"/>
+<img src="./assets/a_cinematic_highly_detailed_minecraft_style_cin.png" width="100%" alt="Minecraft-inspired pirate ship sailing across a cosmic ocean beneath a galaxy"/>
 
 ### PREM / SYSTEMS & BEYOND
 
@@ -63,7 +63,7 @@ I like to take things apart, understand how they work, experiment with ideas and
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="./assets/nexus-project-card.svg" width="100%" alt="NEXUS redstone laboratory project artwork"/>
+<img src="./assets/a_cinematic_minecraft_style_cgi_scene_for_a_github.png" width="100%" alt="Minecraft cosmic voyage across floating islands"/>
 ### NEXUS
 An experimental cursor and desktop interaction project exploring fluid movement, crystalline geometry and context-aware behaviour.
 
@@ -72,7 +72,7 @@ An experimental cursor and desktop interaction project exploring fluid movement,
 [Explore the repository ↗](https://github.com/RobotWorrier909/NEXUS)
 </td>
 <td width="50%" valign="top">
-<img src="./assets/linux-project-card.svg" width="100%" alt="Linux Journey Minecraft library project artwork"/>
+<img src="./assets/a_cinematic_high_detail_minecraft_style_scene_in.png" width="100%" alt="Minecraft pirate ship deck beneath a galaxy"/>
 ### Linux Journey
 A hands-on engineering notebook documenting Linux setup, configuration, troubleshooting and deeper exploration of system internals.
 
