@@ -1,18 +1,12 @@
 <div align="center">
 
-<img src="./assets/Prem%20Systems%20%26%20Beyond%20at%20Sunset.png" width="100%" alt="Minecraft-inspired landscape banner"/>
-
-<br/>
-
-# BEYOND THE KNOWN UNIVERSE
+<img src="./assets/cosmic-voyage-banner.svg" width="100%" alt="Minecraft-inspired pirate ship sailing across a cosmic ocean beneath a galaxy"/>
 
 ### PREM / SYSTEMS & BEYOND
 
-*An endless world. A curious mind. The freedom to explore.*
+*No boundaries. No destination. Just the freedom to explore.*
 
-<br/>
-
-[GitHub](https://github.com/RobotWorrier909) · [Projects](#02--field-notes) · [Research interests](#03--areas-of-exploration)
+[GitHub](https://github.com/RobotWorrier909) · [Expedition log](#05--expedition-log) · [Projects](#03--discoveries)
 
 </div>
 
@@ -20,66 +14,76 @@
 
 <div align="center">
 
-<sub>FIELD JOURNAL · SYSTEMS · COMPUTATION · COSMOS</sub>
+<sub>CAPTAIN'S JOURNAL &nbsp; / &nbsp; UNKNOWN WATERS &nbsp; / &nbsp; INFINITE COSMOS</sub>
 
 </div>
 
-## 01 / The observer
+## 01 / The voyager
 
-I'm an AIML engineering student fascinated by the mechanisms that shape our world — from the smallest operations inside a computer to the immense structures of the universe.
+I'm an AIML engineering student with a curiosity that stretches from the inner workings of computers to the immense scale of the universe.
 
-I learn by questioning, experimenting and building. My goal is not just to use technology, but to understand it deeply enough to create something of my own.
+I like to take things apart, understand how they work, experiment with ideas and build my own versions. I don't want to follow only one route — I want the freedom to explore different fields and discover where they connect.
 
-> *The universe is vast. There is always another question beyond the horizon.*
+*Not chasing a destination. Following questions.*
 
-## 02 / Field notes
+## 02 / Uncharted territories
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### ◈ NEXUS
-
-**Rethinking the desktop cursor.**
-
-An experimental cursor project exploring fluid motion, crystalline geometry and context-aware interaction.
-
-<sub>C++17 · Qt 6 · CMake</sub>
-
-[Enter the project ↗](https://github.com/RobotWorrier909/NEXUS)
-
+<td align="center" width="20%">
+<h3>⚙️</h3>
+<b>Systems</b><br/>
+<sub>Linux · OS · Embedded</sub>
 </td>
-<td width="50%" valign="top">
-
-### ◉ Linux Journey
-
-**A journey beneath the interface.**
-
-A hands-on notebook documenting Linux setup, configuration, troubleshooting and exploration of system internals.
-
-<sub>Linux · System internals · Documentation</sub>
-
-[Enter the project ↗](https://github.com/RobotWorrier909/Linux-Journey)
-
+<td align="center" width="20%">
+<h3>🧠</h3>
+<b>Intelligence</b><br/>
+<sub>AI · ML · Local models</sub>
+</td>
+<td align="center" width="20%">
+<h3>∑</h3>
+<b>Mathematics</b><br/>
+<sub>Foundations · Modelling</sub>
+</td>
+<td align="center" width="20%">
+<h3>⚛️</h3>
+<b>Physics</b><br/>
+<sub>Simulation · Relativity</sub>
+</td>
+<td align="center" width="20%">
+<h3>🌌</h3>
+<b>Cosmos</b><br/>
+<sub>Astrophysics · Cosmology</sub>
 </td>
 </tr>
 </table>
 
-## 03 / Areas of exploration
+## 03 / Discoveries
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/nexus-project-card.svg" width="100%" alt="NEXUS redstone laboratory project artwork"/>
+### NEXUS
+An experimental cursor and desktop interaction project exploring fluid movement, crystalline geometry and context-aware behaviour.
 
-| Domain | Questions I explore |
-|:--|:--|
-| **Systems** | How do operating systems, kernels and hardware work together? |
-| **Artificial intelligence** | How can intelligent systems learn, adapt and make decisions? |
-| **Mathematics** | What structures and principles explain complex phenomena? |
-| **Physics & cosmology** | How can computation help us understand the universe? |
-| **Graphics & interaction** | How can code become meaningful visual experiences? |
+<sub>C++17 · Qt 6 · CMake</sub>
 
-</div>
+[Explore the repository ↗](https://github.com/RobotWorrier909/NEXUS)
+</td>
+<td width="50%" valign="top">
+<img src="./assets/linux-project-card.svg" width="100%" alt="Linux Journey Minecraft library project artwork"/>
+### Linux Journey
+A hands-on engineering notebook documenting Linux setup, configuration, troubleshooting and deeper exploration of system internals.
 
-## 04 / Instruments
+<sub>Linux · System internals · Documentation</sub>
+
+[Explore the repository ↗](https://github.com/RobotWorrier909/Linux-Journey)
+</td>
+</tr>
+</table>
+
+## 04 / Tools aboard
 
 <div align="center">
 
@@ -93,15 +97,17 @@ A hands-on notebook documenting Linux setup, configuration, troubleshooting and 
 
 </div>
 
-## 05 / Current investigations
+## 05 / Expedition log
 
-- Exploring Linux internals and operating-system architecture.
-- Developing physics-based simulations in C++.
-- Investigating local AI architectures and adaptive models.
-- Experimenting with desktop interfaces and visual interaction.
-- Building stronger mathematical foundations for scientific study.
+| Status | Investigation |
+|:--:|:--|
+| ◉ | Exploring Linux internals and operating-system architecture |
+| ◉ | Developing a 2D solar-system physics simulation in C++ |
+| ◉ | Investigating local AI architectures and adaptive models |
+| ◉ | Experimenting with desktop interfaces and visual interaction |
+| ◉ | Building mathematical foundations for scientific research |
 
-## 06 / Activity log
+## 06 / Ship's log
 
 <div align="center">
 
@@ -116,10 +122,10 @@ A hands-on notebook documenting Linux setup, configuration, troubleshooting and 
 
 <div align="center">
 
-### KEEP LOOKING UP.
+*“Not all those who wander are lost. Some are searching for the universe.”*
 
-*There is still so much left to discover.*
+### SAIL · EXPLORE · DISCOVER
 
-<sub>OBSERVE · QUESTION · EXPERIMENT · UNDERSTAND</sub>
+<sub>THE HORIZON IS ONLY THE BEGINNING.</sub>
 
 </div>
